@@ -1,0 +1,7 @@
+{
+  "name": "neon-motion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": { "electron": "^45.8.2", "opentype.js": "^1.3.4", "three": "^0.188.0" }
+}
